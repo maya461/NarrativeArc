@@ -1,0 +1,106 @@
+{
+  "n_chunks": 371,
+  "best_archetype": "Cinderella",
+  "archetype_distance": 0.3202,
+  "archetype_ranking": [
+    [
+      "Cinderella",
+      0.3202
+    ],
+    [
+      "Man in a Hole",
+      0.3931
+    ],
+    [
+      "Rags to Riches",
+      0.4277
+    ],
+    [
+      "Oedipus",
+      0.4315
+    ],
+    [
+      "Icarus",
+      0.4594
+    ],
+    [
+      "Tragedy (Riches to Rags)",
+      0.5574
+    ]
+  ],
+  "turning_points": [
+    {
+      "type": "valley",
+      "index": 10,
+      "position_pct": 2.7,
+      "value": -1.0403991076813783
+    },
+    {
+      "type": "peak",
+      "index": 29,
+      "position_pct": 7.8,
+      "value": -0.635979584519944
+    },
+    {
+      "type": "valley",
+      "index": 47,
+      "position_pct": 12.7,
+      "value": -0.8220873741368203
+    },
+    {
+      "type": "peak",
+      "index": 79,
+      "position_pct": 21.3,
+      "value": -0.2782186483118451
+    },
+    {
+      "type": "valley",
+      "index": 105,
+      "position_pct": 28.3,
+      "value": -0.9075948281080677
+    },
+    {
+      "type": "peak",
+      "index": 132,
+      "position_pct": 35.6,
+      "value": -0.15084561964631607
+    },
+    {
+      "type": "valley",
+      "index": 158,
+      "position_pct": 42.6,
+      "value": -0.8834110565543362
+    },
+    {
+      "type": "peak",
+      "index": 189,
+      "position_pct": 50.9,
+      "value": -0.581734854449326
+    },
+    {
+      "type": "valley",
+      "index": 263,
+      "position_pct": 70.9,
+      "value": -1.0136411746575007
+    },
+    {
+      "type": "peak",
+      "index": 292,
+      "position_pct": 78.7,
+      "value": -0.2741032386658713
+    },
+    {
+      "type": "valley",
+      "index": 340,
+      "position_pct": 91.6,
+      "value": -0.9368290766769211
+    }
+  ],
+  "main_characters": [
+    "Rochester",
+    "Jane",
+    "Fairfax",
+    "Reed",
+    "John"
+  ]
+}

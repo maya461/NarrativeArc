@@ -1,0 +1,41 @@
+{
+  "n_chunks": 7,
+  "best_archetype": "Man in a Hole",
+  "archetype_distance": 0.1757,
+  "archetype_ranking": [
+    [
+      "Man in a Hole",
+      0.1757
+    ],
+    [
+      "Rags to Riches",
+      0.2133
+    ],
+    [
+      "Cinderella",
+      0.234
+    ],
+    [
+      "Oedipus",
+      0.4965
+    ],
+    [
+      "Icarus",
+      0.5132
+    ],
+    [
+      "Tragedy (Riches to Rags)",
+      0.5904
+    ]
+  ],
+  "turning_points": [
+    {
+      "type": "valley",
+      "index": 1,
+      "position_pct": 14.3,
+      "value": -1.0321231968867193
+    }
+  ],
+  "main_characters": [],
+  "character_mention_coverage": {}
+}
